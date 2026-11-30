@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El estante común</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* colores
+           #7A4236 terracota - titulos y nombre de la pagina
+           #3B2822 cafe - texto
+           #FFFFFF blanco - fondo
+           #F7F1E5 crema - barra del menu
+           #9DC4E8 azul - recuadros */
+        body { background-color: #FFFFFF; color: #3B2822; font-family: 'Poppins', sans-serif; margin: 0; }
+        .hoja { width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 55px; color: #7A4236; text-align: center; letter-spacing: 4px; margin-bottom: 10px; }
+        h2 { font-family: 'Playfair Display', serif; color: #7A4236; text-align: center; }
+        h3 { font-family: 'Playfair Display', serif; color: #7A4236; border-bottom: 2px solid #9DC4E8; padding-bottom: 4px; }
+        .menu { text-align: center; background-color: #F7F1E5; border-top: 1px solid #7A4236; border-bottom: 1px solid #7A4236; padding: 8px; }
+        .menu a { color: #3B2822; text-decoration: none; margin: 0 15px; font-family: 'Poppins', sans-serif; font-size: 13px; }
+        .menu a:hover { text-decoration: underline; }
+        td { text-align: center; vertical-align: top; padding: 10px; font-family: 'Poppins', sans-serif; font-size: 13px; }
+        td a { color: #3B2822; text-decoration: none; }
+        a { color: #7A4236; }
+        .portada { width: 150px; height: 225px; border: 1px solid #3B2822; }
+        .portada:hover { border: 3px solid #7A4236; }
+        p { line-height: 1.5; }
+        /* imagen para elfondo */
+        .encabezado { background-image: url("imagenes/encabezado.jpg"); background-size: cover; background-position: center; padding-top: 30px; }
+        .encabezado h1 { margin-top: 0; margin-bottom: 30px; }
+        .encabezado .menu { background-color: rgba(247, 241, 229, 0.85); }
+        .pie { background-image: url("imagenes/pie.jpg"); background-size: cover; background-position: center; height: 70px; margin-top: 30px; border-top: 1px solid #7A4236; }
+        /* recomendacion mes */
+        .recomendacion { background-color: #9DC4E8; padding: 20px; margin: 40px 0 20px 0; text-align: center; }
+        .recomendacion h2 { margin-top: 0; }
+        .recomendacion p { text-align: left; }
+        .destacado { color: #7A4236; font-weight: bold; }
+        .recomendacion .puntaje { text-align: center; font-size: 18px; }
+        .video { border: none; }
+    </style>
+</head>
+<body>
+<header class="encabezado">
+<h1>EL ESTANTE COMÚN</h1>
+
+<nav class="menu">
+    <a href="index.html">INICIO</a>
+    <a href="terror.html">TERROR</a>
+    <a href="romance.html">ROMANCE</a>
+    <a href="fantasia.html">FANTASÍA</a>
+    <a href="ciencia-ficcion.html">CIENCIA FICCIÓN</a>
+    <a href="nosotras.html">NOSOTRAS</a>
+</nav>
+</header>
+<main class="hoja">
+
+    <h2>¿Buscas tu próxima lectura?</h2>
+    <p style="text-align: center;">Un espacio hecho por dos lectoras y amigas universitarias que comparten sus recomendaciones donde exploramos mundos de fantasía, ciencia ficción, romance y terror.</p>
+    <p style="text-align: center;">Todo empezó como intercambio de libros entre materias, apuntes y charlas interminables. Hoy reunimos aquí nuestras lecturas favoritas: las que nos hicieron suspirar, desvelarnos o quedarnos pensando para ayudarte a encontrar tu próxima historia</p>
+    <table align="center">
+        <tr>
+            <td>
+                <a href="terror.html">
+                    <img class="portada" src="imagenes/terror/carrie.jpg"><br>
+                    <b>TERROR</b>
+                </a>
+            </td>
+            <td>
+                <a href="romance.html">
+                    <img class="portada" src="imagenes/romance/orgullo-y-prejuicio.jpg"><br>
+                    <b>ROMANCE</b>
+                </a>
+            </td>
+            <td>
+                <a href="fantasia.html">
+                    <img class="portada" src="imagenes/fantasia/el-nombre-del-viento.jpg"><br>
+                    <b>FANTASÍA</b>
+                </a>
+            </td>
+            <td>
+                <a href="ciencia-ficcion.html">
+                    <img class="portada" src="imagenes/ciencia-ficcion/el-problema-de-los-tres-cuerpos.jpg"><br>
+                    <b>CIENCIA FICCIÓN</b>
+                </a>
+            </td>
+        </tr>
+    </table>
+    
+    <h2>Recomendación del mes:</h2>
+    <section class="recomendacion">
+        <h2> <a class="destacado" href="https://editorialuniversitariauanl.publica.la/library/publication/popurri-1771277726">Popurrí - Julio Mejía III </a></h2>
+        <p>Te recomendamos <a class="destacado" href="https://editorialuniversitariauanl.publica.la/library/publication/popurri-1771277726">Popurrí</a> porque es una obra que desafía lo que debe ser un poema al utilizar material de la cultura pop y un tono humorístico en su juego. Esta es una lectura libre de prejuicios donde conceptos filosóficos, personajes históricos y chistes de la actualidad conviven en la misma página.</p>
+        <p class="puntaje">Calificación: <b>10/10</b></p>
+        <iframe class="video" width="480" height="270" src="https://www.youtube.com/embed/v8JUsRYLdVY" allowfullscreen></iframe>
+    </section>
+
+</main>
+<footer class="pie"></footer>
+</body>
+</html>
